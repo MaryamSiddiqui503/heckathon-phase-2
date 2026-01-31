@@ -7,3 +7,5 @@
    - Local:        http://localhost:3001
 
  ✓ Ready in 19.2s
+ ○ Compiling /page ...
+ ✓ Compiled /page in 37.4s (458 modules)
